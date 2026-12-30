@@ -6,4 +6,4 @@
 - 29/29 engine unit tests passed. 18/18 real headless Chromium UI checks passed (desktop 1440px, mobile 390px).
 - Tested real file upload using synthetic data, invalid CSV rejection, mixed-data export safety, manual matching and undo, download, per-currency arithmetic and no external page requests.
 - Desktop and mobile captures are actual rendered local prototype. No external company data, account credentials or paid services used.
-- AWS cloud account, public deployment, repository and contest entry are unconfirmed. USD spent: $0.
+- Public MIT repository created and all 13 initial source files verified against local originals. AWS cloud account, public Amplify deployment and contest entry are unconfirmed. USD spent: $0.
